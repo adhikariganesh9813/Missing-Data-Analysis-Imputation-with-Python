@@ -1,4 +1,4 @@
-# Missing Data Detection (Python)
+# Missing Data Analysis & Imputation with Python - Missing Data Detection
 
 Detect, visualize, and handle missing values in an Excel dataset using pandas and seaborn. This project walks through profiling missingness, generating a missing/zero-value report, visualizing a heatmap, and applying common imputation strategies.
 
